@@ -1,0 +1,373 @@
+
+/* ============================
+   GRAPHIC GALAXY WEBSITE
+   Professional CSS
+============================= */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#adc29f;
+    color:#333;
+    line-height:1.7;
+}
+
+/*==========================
+HEADER
+==========================*/
+
+header{
+    background:#2fb60d;
+    color:rgb(255, 255, 255);
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+header h1{
+    font-size:35px;
+    color:#3d921b;
+}
+
+header p{
+    font-size:14px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    color:rgb(76, 165, 25);
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#51aa28;
+}
+
+/*==========================
+HERO SECTION
+==========================*/
+
+#home{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url(images/background.jpg);
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+#home h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+#home p{
+    font-size:20px;
+    max-width:800px;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    background:#619636;
+    color:white;
+    font-size:18px;
+    border-radius:40px;
+    cursor:pointer;
+    transition:.4s;
+    margin-right:15px;
+}
+
+button:hover{
+    background:#43a50b;
+    transform:translateY(-5px);
+}
+
+/*==========================
+SECTIONS
+==========================*/
+
+section{
+    padding:90px 10%;
+}
+
+section h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+    color:#111827;
+}
+
+/*==========================
+ABOUT
+==========================*/
+
+#about{
+    background:rgb(71, 170, 14);
+}
+
+#about h3{
+    color:#3aa01b;
+    margin-top:25px;
+}
+
+#about ul{
+    margin-top:20px;
+    margin-left:25px;
+}
+
+#about li{
+    margin-bottom:10px;
+}
+
+/*==========================
+SERVICES
+==========================*/
+
+#services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+    background:#54ac1a;
+}
+
+#services h2{
+    grid-column:1/-1;
+}
+
+#services article{
+    background:rgb(70, 156, 20);
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:.4s;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+#services article:hover{
+    transform:translateY(-10px);
+}
+
+#services h3{
+    color:#00a2ff;
+    margin-bottom:15px;
+}
+
+/*==========================
+PORTFOLIO
+==========================*/
+
+#portfolio{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+#portfolio h2{
+    grid-column:1/-1;
+}
+
+#portfolio figure{
+    background:rgb(105, 199, 18);
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(84, 177, 9, 0.1);
+    transition:.4s;
+}
+
+#portfolio figure:hover{
+    transform:scale(1.04);
+}
+
+#portfolio img{
+    width:100%;
+    display:block;
+}
+
+figcaption{
+    padding:18px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/*==========================
+WHY CHOOSE US
+==========================*/
+
+section ul{
+    max-width:600px;
+    margin:auto;
+}
+
+section ul li{
+    margin-bottom:15px;
+}
+
+/*==========================
+TESTIMONIALS
+==========================*/
+
+#testimonials{
+    background:#66c527;
+    color:white;
+}
+
+#testimonials h2{
+    color:white;
+}
+
+blockquote{
+    background:#1f2937;
+    padding:30px;
+    border-left:6px solid #00d4ff;
+    border-radius:10px;
+    margin-bottom:30px;
+}
+
+/*==========================
+PRICING
+==========================*/
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#00a2ff;
+    color:white;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:18px;
+    text-align:center;
+}
+
+table tr:nth-child(even){
+    background:#3da50d;
+}
+
+/*==========================
+FAQ
+==========================*/
+
+details{
+    background:rgb(66, 145, 14);
+    margin-bottom:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+summary{
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/*==========================
+CONTACT
+==========================*/
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-top:10px;
+    margin-bottom:20px;
+    border:1px solid #5ab41e;
+    border-radius:8px;
+    font-size:16px;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    outline:none;
+    border:2px solid #00a2ff;
+}
+
+/*==========================
+FOOTER
+==========================*/
+
+footer{
+    background:#68dd25;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+footer h3{
+    color:#061013;
+    margin-bottom:10px;
+}
+
+/*==========================
+RESPONSIVE
+==========================*/
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav ul{
+    flex-direction:column;
+    margin-top:20px;
+}
+
+#home h2{
+    font-size:38px;
+}
+
+section h2{
+    font-size:30px;
+}
+
+button{
+    display:block;
+    margin:15px auto;
+}
+
+}
